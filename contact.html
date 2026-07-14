@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | ChocoDelight Factory</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+🍫 ChocoDelight Factory
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="manufacturing.html">Manufacturing</a></li>
+
+<li><a href="quality.html">Quality</a></li>
+
+<li><a href="orders.html">Orders</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html" class="active">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Contact Us</h1>
+
+<p>We'd Love to Hear From You</p>
+
+</div>
+
+</section>
+
+<section class="order-section">
+
+<h2>Send Us a Message</h2>
+
+<form id="contactForm">
+
+<label>Full Name</label>
+
+<input type="text" placeholder="Enter Your Name" required>
+
+<label>Email</label>
+
+<input type="email" placeholder="Enter Your Email" required>
+
+<label>Phone Number</label>
+
+<input type="tel" placeholder="Enter Phone Number" required>
+
+<label>Subject</label>
+
+<input type="text" placeholder="Subject">
+
+<label>Message</label>
+
+<textarea rows="6" placeholder="Write Your Message..." required></textarea>
+
+<div class="btn-group">
+
+<button type="submit">Send Message</button>
+
+<button type="reset">Clear</button>
+
+</div>
+
+</form>
+
+</section>
+
+<section class="features">
+
+<div>
+
+<i class="fa-solid fa-location-dot"></i>
+
+<h3>Factory Address</h3>
+
+<p>Industrial Area, Bangalore, Karnataka</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-phone"></i>
+
+<h3>Phone</h3>
+
+<p>+91 98765 43210</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-envelope"></i>
+
+<h3>Email</h3>
+
+<p>info@chocodelight.com</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-clock"></i>
+
+<h3>Working Hours</h3>
+
+<p>Mon - Sat : 9:00 AM - 6:00 PM</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>🍫 ChocoDelight Factory</h2>
+
+<p>Thank You For Visiting Our Website</p>
+
+<div class="icons">
+
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-twitter"></i>
+<i class="fab fa-youtube"></i>
+
+</div>
+
+<p>© 2026 ChocoDelight Factory. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("✅ Thank You!\n\nYour message has been sent successfully.");
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>

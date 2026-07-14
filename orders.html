@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Chocolates | ChocoDelight Factory</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+🍫 ChocoDelight Factory
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="manufacturing.html">Manufacturing</a></li>
+
+<li><a href="quality.html">Quality</a></li>
+
+<li><a href="orders.html" class="active">Orders</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Order Delicious Chocolates</h1>
+
+<p>Freshly Made • Premium Quality • Fast Delivery</p>
+
+</div>
+
+</section>
+
+<!-- Order Form -->
+
+<section class="order-section">
+
+<h2>Place Your Order</h2>
+
+<form id="orderForm">
+
+<label>Customer Name</label>
+
+<input type="text" id="name" placeholder="Enter your name" required>
+
+<label>Email</label>
+
+<input type="email" id="email" placeholder="Enter your email" required>
+
+<label>Phone Number</label>
+
+<input type="tel" id="phone" placeholder="Enter phone number" required>
+
+<label>Select Chocolate</label>
+
+<select id="product">
+
+<option>Dairy Milk</option>
+
+<option>Silk Chocolate</option>
+
+<option>Dark Chocolate</option>
+
+<option>Fruit & Nut</option>
+
+<option>Hazelnut Chocolate</option>
+
+<option>Caramel Chocolate</option>
+
+<option>White Chocolate</option>
+
+<option>Chocolate Truffle</option>
+
+</select>
+
+<label>Quantity</label>
+
+<input type="number" id="qty" value="1" min="1" max="20">
+
+<label>Delivery Address</label>
+
+<textarea id="address" rows="5" placeholder="Enter Delivery Address"></textarea>
+
+<label>Payment Method</label>
+
+<div class="payment">
+
+<label><input type="radio" name="pay" checked> Cash on Delivery</label>
+
+<label><input type="radio" name="pay"> UPI</label>
+
+<label><input type="radio" name="pay"> Credit / Debit Card</label>
+
+</div>
+
+<label>Special Instructions</label>
+
+<textarea rows="4" placeholder="Write your message..."></textarea>
+
+<div class="btn-group">
+
+<button type="submit">Place Order</button>
+
+<button type="reset">Reset</button>
+
+</div>
+
+</form>
+
+</section>
+
+<!-- Delivery -->
+
+<section class="features">
+
+<div>
+
+<i class="fa-solid fa-truck-fast"></i>
+
+<h3>Fast Delivery</h3>
+
+<p>Delivery within 24 Hours.</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-box-open"></i>
+
+<h3>Safe Packaging</h3>
+
+<p>Fresh & Hygienic Packaging.</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-credit-card"></i>
+
+<h3>Secure Payment</h3>
+
+<p>100% Safe Payment Options.</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-headset"></i>
+
+<h3>24×7 Support</h3>
+
+<p>Customer Support Anytime.</p>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<h2>🍫 ChocoDelight Factory</h2>
+
+<p>Crafting Happiness Since 1998</p>
+
+<div class="icons">
+
+<i class="fab fa-facebook"></i>
+
+<i class="fab fa-instagram"></i>
+
+<i class="fab fa-twitter"></i>
+
+<i class="fab fa-youtube"></i>
+
+</div>
+
+<p>© 2026 ChocoDelight Factory | All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+document.getElementById("orderForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("🎉 Thank You!\n\nYour Chocolate Order has been placed successfully.");
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>
